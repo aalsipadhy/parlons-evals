@@ -1,0 +1,44 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+H01,j'ai grandi à canada,au canada,pass,"C'est un pays magnifique, tu habitais dans quelle province ? On dit plutôt que tu as grandi au Canada, avec l'article masculin.","[{""original"":""à canada"",""corrected"":""au Canada"",""explanation"":""Masculine countries starting with a consonant use 'au' instead of 'à'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à canada"",
+      ""corrected"": ""au Canada"",
+      ""explanation"": ""Masculine countries starting with a consonant use 'au' instead of 'à'."",
+      ""category"": ""other""
+    }
+  ]
+}",64,30,139,69,1349,1506,
+H02,nous avons resté à la maison tout le weekend,sommes restés,pass,"On dit plutôt nous sommes restés à la maison car c'est le verbe être pour le passé composé. Est-ce que tu as fait quelque chose de spécial, comme regarder un film ou cuisiner ?","[{""original"":""nous avons resté"",""corrected"":""nous sommes restés"",""explanation"":""The verb 'rester' uses 'être' as its auxiliary in compound tenses."",""category"":""verb_conjugation""}]",1,"{""corrections"":[{""original"":""nous avons resté"",""corrected"":""nous sommes restés"",""explanation"":""The verb 'rester' uses 'être' as its auxiliary in compound tenses."",""category"":""verb_conjugation""}]}",68,43,143,46,1091,1226,
+H03,mon frère est plus grand que je,que moi,pass,"C'est presque ça, mais on dit plutôt plus grand que moi. Est-ce qu'il est beaucoup plus âgé que toi aussi ?","[{""original"":""que je"",""corrected"":""que moi"",""explanation"":""Stressed pronouns (moi, toi, lui, etc.) must be used after 'que' in comparisons."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je"",
+      ""corrected"": ""que moi"",
+      ""explanation"": ""Stressed pronouns (moi, toi, lui, etc.) must be used after 'que' in comparisons."",
+      ""category"": ""other""
+    }
+  ]
+}",65,29,140,73,1376,1434,
+H04,quand j'étais petite je vais à l'école à pied,allais,pass,C est une bonne habitude pour rester en forme. Est-ce que ton école était loin de ta maison ?,"[{""original"":""je vais"",""corrected"":""j'allais"",""explanation"":""The imperfect tense is required to describe a habitual action in the past."",""category"":""verb_conjugation""}]",1,"{""corrections"":[{""original"":""je vais"",""corrected"":""j'allais"",""explanation"":""The imperfect tense is required to describe a habitual action in the past."",""category"":""verb_conjugation""}]}",72,23,147,41,1417,1531,
+H05,je m'intéresse pour la musique classique,intéresse à,pass,"C'est un excellent choix, il y a tellement de chefs-d'œuvre à découvrir. Est-ce que tu as un compositeur ou un instrument préféré en particulier ?","[{""original"":""m'intéresse pour"",""corrected"":""m'intéresse à"",""explanation"":""The verb 's'intéresser' is followed by the preposition 'à', not 'pour'."",""category"":""idiom_slang""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""m'intéresse pour"",
+      ""corrected"": ""m'intéresse à"",
+      ""explanation"": ""The verb 's'intéresser' is followed by the preposition 'à', not 'pour'."",
+      ""category"": ""idiom_slang""
+    }
+  ]
+}",67,36,142,82,1219,1272,
+H06,on se voit demain devant la gare vers midi,none,pass,"C'est parfait pour moi, je serai au rendez-vous. Est-ce que tu as déjà une idée d'endroit pour aller manger un morceau ?",[],0,"{
+  ""corrections"": []
+}",67,33,142,10,1172,1262,
+H07,j'aimerais bien partir en vacances en Italie cet été,none,pass,"C'est une excellente idée, l'Italie est magnifique à cette période de l'année. Tu as déjà choisi une ville ou une région précise pour ton voyage ?",[],0,"{""corrections"":[]}",70,34,145,5,1003,1059,
+H08,il pleut depuis ce matin donc je reste chez moi,none,pass,"C'est dommage pour le temps, mais c'est l'occasion idéale pour se détendre. Tu as prévu de regarder un film ou de lire un peu pour passer l'après-midi ?",[],0,"{""corrections"": []}",69,42,144,6,1531,1583,
+H09,c'est le livre dont je t'ai parlé,none,pass,"Ah, je me souviens, c'est celui sur l'histoire de Paris ? Est-ce que tu as déjà commencé à le lire ?",[],0,"{
+  ""corrections"": []
+}",69,31,144,10,1052,1113,
+H10,est-ce que tu as déjà mangé dans ce restaurant,none,pass,"Non, je n'y suis jamais allé, mais j'en ai entendu beaucoup de bien récemment. Et toi, est-ce que tu aimes la cuisine qu'ils servent là-bas ?",[],0,"{
+  ""corrections"": []
+}",70,41,145,10,1165,1299,

@@ -1,0 +1,96 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+S01,je sais pas trop ce que je vais faire ce week-end,none,pass,"Tu ne sais pas trop ce que tu vas faire ? Parfois, ça fait du bien de ne rien prévoir à l'avance. Est-ce que tu as quand même quelques idées, comme aller au cinéma ou voir des amis ?",[],0,"{
+  ""corrections"": []
+}",136,47,205,10,1081,1148,
+S02,t'as vu le match hier soir,none,pass,"Oui, je l'ai regardé avec des amis et c'était vraiment intense jusqu'à la fin. Et toi, tu es plutôt supporter de quelle équipe en général ?",[],0,"{""corrections"":[]}",131,36,200,5,1104,1207,
+S03,y a un nouveau café qui a ouvert à côté de chez moi,none,pass,"C'est super, est-ce que tu y es déjà allé pour goûter leur café ? L'ambiance a l'air sympa à l'intérieur ?",[],0,"{
+  ""corrections"": []
+}",136,34,205,10,1093,1197,
+S04,nous on préfère rester à la maison le dimanche,none,pass,C'est vrai que c'est agréable de se détendre chez soi. Est-ce que vous en profitez pour cuisiner un bon petit plat ou pour regarder des films ?,[],0,"{
+  ""corrections"": []
+}",133,37,202,10,1276,1341,
+S05,ce film je l'ai vu trois fois,none,pass,"C'est vrai qu'il est excellent, tu as bon goût. Quel est ton personnage préféré dans l'histoire ?",[],0,"{""corrections"": []}",132,25,201,6,1066,1132,
+S06,tu vas où ce soir,none,pass,"Je vais simplement boire un verre en terrasse avec des amis. Et toi, tu as quelque chose de prévu pour ton samedi soir ?",[],0,"{
+  ""corrections"": []
+}",128,26,197,10,994,1051,
+S07,c'est trop bien ce resto,none,pass,"C'est vrai, l'ambiance est super sympa ici. Est-ce que tu as déjà choisi ce que tu veux manger ?",[],0,"{""corrections"": []}",130,28,199,6,1753,1823,
+S08,faut que j'y aille sinon je vais rater mon train,none,pass,"C'est vrai, il ne faut pas que tu rates ton train. Tu pars en voyage pour le week-end ou c'est juste pour rentrer chez toi ?",[],0,"{""corrections"":[]}",138,34,207,5,1114,1238,
+S09,du coup on se retrouve devant le métro,none,pass,"Ça marche, on se retrouve devant la station à dix-huit heures. Est-ce que tu sais quelle sortie il faut prendre pour arriver plus vite au café ?",[],0,"{""corrections"":[]}",131,34,200,5,1111,1233,
+S10,en fait j'ai pas compris ce qu'il a dit,none,pass,C'est vrai qu'il parle un peu vite et utilise beaucoup d'argot. Est-ce que tu veux que je te répète la phrase plus lentement ?,[],0,"{
+  ""corrections"": []
+}",136,35,205,10,1467,1539,
+S11,c'est des amis de la fac,none,fail,Ce sont des amis de la fac. Et vous vous voyez souvent pour boire un café ou sortir ensemble ?,"[{""original"":""c'est des amis"",""corrected"":""ce sont des amis"",""explanation"":""Use 'ce sont' instead of 'c'est' for plural things or people."",""category"":""verb_conjugation""}]",1,"{""corrections"":[{""original"":""c'est des amis"",""corrected"":""ce sont des amis"",""explanation"":""Use 'ce sont' instead of 'c'est' for plural things or people."",""category"":""verb_conjugation""}]}",131,21,200,48,1611,1732,
+S12,ça te dit d'aller boire un verre après le boulot,none,pass,"C'est une excellente idée, je suis partant. Tu connais un bar sympa dans le quartier ?",[],0,"{
+  ""corrections"": []
+}",136,21,205,10,1101,1230,
+S13,t'as allé où hier soir,es allé,pass,"Tu es allé où hier soir ? Moi, je suis resté tranquillement à la maison, et toi, tu as fait quelque chose de spécial ?","[{""original"":""t'as allé"",""corrected"":""tu es allé"",""explanation"":""Movement verbs like 'aller' use 'être' (to be) instead of 'avoir' (to have)."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""t'as allé"",
+      ""corrected"": ""tu es allé"",
+      ""explanation"": ""Movement verbs like 'aller' use 'être' (to be) instead of 'avoir' (to have)."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",130,30,199,81,1728,1840,
+S14,je sais pas qu'est-ce que tu veux manger,ce que,pass,Je ne sais pas ce que tu veux manger non plus. Ça te dirait de tester le nouveau petit restaurant italien dans ma rue ?,"[{""original"":""qu'est-ce que"",""corrected"":""ce que"",""explanation"":""Use 'ce que' for 'what' in the middle of a sentence."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""qu'est-ce que"",
+      ""corrected"": ""ce que"",
+      ""explanation"": ""Use 'ce que' for 'what' in the middle of a sentence."",
+      ""category"": ""other""
+    }
+  ]
+}",135,27,204,71,1613,1671,
+S15,y a beaucoup des gens dans le métro ce matin,beaucoup de gens,pass,"Il y a beaucoup de monde dans le métro ce matin. C'est vrai que c'est souvent saturé à cette heure-là, tu as réussi à trouver une place assise ?","[{""original"":""beaucoup des gens"",""corrected"":""beaucoup de gens"",""explanation"":""Use 'de' instead of 'des' after quantity words like 'beaucoup'."",""category"":""vocabulary""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des gens"",
+      ""corrected"": ""beaucoup de gens"",
+      ""explanation"": ""Use 'de' instead of 'des' after quantity words like 'beaucoup'."",
+      ""category"": ""vocabulary""
+    }
+  ]
+}",133,39,202,73,1129,1185,
+S16,faut que je vais au boulot demain,aille,pass,"Il faut que tu ailles au boulot demain, c'est vrai. Tu travailles dans quel domaine exactement ?","[{""original"":""que je vais"",""corrected"":""que j'aille"",""explanation"":""Use a different verb form after 'il faut que'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je vais"",
+      ""corrected"": ""que j'aille"",
+      ""explanation"": ""Use a different verb form after 'il faut que'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",132,24,201,69,1534,1586,
+S17,j'ai pas de l'argent sur moi,d'argent,pass,"Ah, tu n'as pas d'argent sur toi ! Ce n'est pas grave, je peux t'inviter pour cette fois. Tu veux aller prendre un café ou manger une pâtisserie ?","[{""original"":""de l'argent"",""corrected"":""d'argent"",""explanation"":""Use 'de' instead of 'de l'/'du' after a negative like 'pas'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""de l'argent"",
+      ""corrected"": ""d'argent"",
+      ""explanation"": ""Use 'de' instead of 'de l'/'du' after a negative like 'pas'."",
+      ""category"": ""other""
+    }
+  ]
+}",133,42,202,75,916,971,
+S18,nous on a allé au cinéma hier,est allé,pass,"Ah, vous êtes allés au cinéma hier ! Quel film est-ce que vous avez vu ?","[{""original"":""on a allé"",""corrected"":""on est allé"",""explanation"":""Movement verbs like go use 'être' instead of 'avoir'."",""category"":""verb_conjugation""}]",1,"{""corrections"":[{""original"":""on a allé"",""corrected"":""on est allé"",""explanation"":""Movement verbs like go use 'être' instead of 'avoir'."",""category"":""verb_conjugation""}]}",130,20,199,40,1264,1318,
+S19,on se voit à la weekend,le week-end,fail,On se voit ce week-end ! Qu'est-ce que tu as prévu de beau pour samedi ?,"[{""original"":""à la weekend"",""corrected"":""ce week-end"",""explanation"":""Use 'ce' for 'this' and remember that 'week-end' is a masculine word."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à la weekend"",
+      ""corrected"": ""ce week-end"",
+      ""explanation"": ""Use 'ce' for 'this' and remember that 'week-end' is a masculine word."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",129,22,198,77,1331,1388,
+S20,tu veux venir avec moi ou tu préfères rester à maison,à la maison,pass,"Tu préfères rester à la maison ? Je viendrais bien avec toi, mais où est-ce que tu comptes aller exactement ?","[{""original"":""à maison"",""corrected"":""à la maison"",""explanation"":""In French, we must use 'la' before 'maison'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à maison"",
+      ""corrected"": ""à la maison"",
+      ""explanation"": ""In French, we must use 'la' before 'maison'."",
+      ""category"": ""other""
+    }
+  ]
+}",135,27,204,67,1136,1189,

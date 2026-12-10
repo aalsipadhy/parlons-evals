@@ -1,0 +1,94 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+D01,hier j'ai allé au marché et je suis acheté des pommes,suis allé,pass,"Hier, tu es allé au marché et tu as acheté des pommes ! C'est super, est-ce que tu as trouvé d'autres bons fruits de saison là-bas ?","[{""original"":""j'ai allé"",""corrected"":""je suis allé"",""explanation"":""Movement verbs like 'aller' use 'être' instead of 'avoir'."",""category"":""verb_conjugation""},{""original"":""je suis acheté"",""corrected"":""j'ai acheté"",""explanation"":""Most verbs like 'acheter' use 'avoir' instead of 'être'."",""category"":""verb_conjugation""}]",2,"{
+  ""corrections"": [
+    {
+      ""original"": ""j'ai allé"",
+      ""corrected"": ""je suis allé"",
+      ""explanation"": ""Movement verbs like 'aller' use 'être' instead of 'avoir'."",
+      ""category"": ""verb_conjugation""
+    },
+    {
+      ""original"": ""je suis acheté"",
+      ""corrected"": ""j'ai acheté"",
+      ""explanation"": ""Most verbs like 'acheter' use 'avoir' instead of 'être'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",207,37,205,133,1536,1746,
+D02,je pense que il est trop tard pour appeler,qu'il,pass,"Je pense qu'il est trop tard pour appeler. Tu as raison, il vaut mieux attendre demain matin pour ne pas réveiller tout le monde. C'est pour un sujet important ?","[{""original"":""que il"",""corrected"":""qu'il"",""explanation"":""Use qu' before words starting with a vowel sound."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que il"",
+      ""corrected"": ""qu'il"",
+      ""explanation"": ""Use qu' before words starting with a vowel sound."",
+      ""category"": ""other""
+    }
+  ]
+}",204,40,202,63,1126,1188,
+D03,si tu viens demain on va aller à la plage,none,pass,"C'est une excellente idée, j'espère qu'il fera beau. Tu penses qu'on pourra se baigner ou l'eau sera trop froide ?",[],0,"{
+  ""corrections"": []
+}",204,34,202,10,1302,1390,
+D04,je suis d'accord avec toi mais je pense pas que c'est une bonne idée,soit,pass,"Je ne pense pas que ce soit une bonne idée, mais c'est intéressant comme point de vue. Qu'est-ce qui te fait dire ça exactement ?","[{""original"":""je pense pas que c'est"",""corrected"":""je ne pense pas que ce soit"",""explanation"":""Negative thoughts or opinions need a specific verb form after 'que'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""je pense pas que c'est"",
+      ""corrected"": ""je ne pense pas que ce soit"",
+      ""explanation"": ""Negative thoughts or opinions need a specific verb form after 'que'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",212,33,210,78,1105,1242,
+D05,ça fait trois ans que j'habite à paris,none,pass,"C'est génial, tu dois bien connaître la ville maintenant. Quel est ton quartier préféré pour te promener le week-end ?",[],0,"{""corrections"":[]}",205,28,203,5,662,817,
+D06,je me souviens pas de son nom,none,pass,"Je ne me souviens pas de son nom. C'est frustrant quand ça arrive, n'est-ce pas ? C'est quelqu'un qu'on a rencontré ensemble récemment ?",[],0,"{
+  ""corrections"": []
+}",203,41,201,10,1103,1176,
+D07,j'ai besoin de parler avec mon manager demain matin,none,pass,C'est pour discuter de quoi exactement ? Est-ce que tu as une présentation importante à lui faire ou c'est pour un point régulier ?,[],0,"{
+  ""corrections"": []
+}",205,31,203,10,1342,1481,
+D08,elle m'a dit qu'elle va venir mais elle est pas venue,allait,pass,"Elle t'a dit qu'elle allait venir ? C'est vraiment dommage qu'elle t'ait posé un lapin, tu devais faire quoi avec elle ?","[{""original"":""elle va venir"",""corrected"":""elle allait venir"",""explanation"":""Use the past form to describe an event planned in the past."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""elle va venir"",
+      ""corrected"": ""elle allait venir"",
+      ""explanation"": ""Use the past form to describe an event planned in the past."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",209,36,207,69,1677,1801,
+D09,je cherche un appartement qui a deux chambres,none,pass,C'est une excellente idée d'avoir un peu plus d'espace. Tu cherches dans quel quartier de la ville exactement ?,[],0,"{
+  ""corrections"": []
+}",202,27,200,10,910,1016,
+D10,le réunion a commencé en retard parce que le patron était malade,la réunion,pass,"La réunion a commencé en retard. C'est dommage, est-ce qu'elle a duré longtemps quand même ?","[{""original"":""le réunion"",""corrected"":""la réunion"",""explanation"":""Réunion is a feminine word and needs a feminine article."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""le réunion"",
+      ""corrected"": ""la réunion"",
+      ""explanation"": ""Réunion is a feminine word and needs a feminine article."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",206,26,204,65,1383,1482,
+D11,c'est la personne que je t'ai parlé hier,dont,pass,"C'est la personne dont je t'ai parlé hier. Ah oui, je m'en rappelle, qu'est-ce qu'elle t'a dit de beau ?","[{""original"":""que je t'ai parlé"",""corrected"":""dont je t'ai parlé"",""explanation"":""Use 'dont' because we say 'parler de' (to talk about) someone."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je t'ai parlé"",
+      ""corrected"": ""dont je t'ai parlé"",
+      ""explanation"": ""Use 'dont' because we say 'parler de' (to talk about) someone."",
+      ""category"": ""other""
+    }
+  ]
+}",206,37,204,78,1417,2050,
+D12,j'ai mangé beaucoup des fruits ce matin,beaucoup de,pass,"Ah, tu as mangé beaucoup de fruits ce matin ! C'était quoi comme fruits, des pommes ou des fraises ?","[{""original"":""beaucoup des"",""corrected"":""beaucoup de"",""explanation"":""Use 'de' after 'beaucoup', even if the next word is plural."",""category"":""vocabulary""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des"",
+      ""corrected"": ""beaucoup de"",
+      ""explanation"": ""Use 'de' after 'beaucoup', even if the next word is plural."",
+      ""category"": ""vocabulary""
+    }
+  ]
+}",204,26,202,70,1124,1220,
+D13,on a visité le musée et puis on est allés manger,none,pass,"C'est super, quel musée avez-vous choisi de visiter ? Et qu'est-ce que vous avez mangé de bon après ?",[],0,"{""corrections"":[]}",207,29,205,5,1000,1129,
+D14,je vais te le donner demain si tu veux,none,pass,"C'est parfait, ça me convient très bien. Tu veux qu'on se voie à quelle heure pour faire ça ?",[],0,"{
+  ""corrections"": []
+}",203,25,201,10,1345,1431,

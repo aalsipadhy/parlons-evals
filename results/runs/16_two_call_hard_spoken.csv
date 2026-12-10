@@ -1,0 +1,185 @@
+﻿id,mode,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,merged_input_tokens,merged_output_tokens,reply_latency_ms,corrections_latency_ms,merged_latency_ms,total_latency_ms,roundtrip_ms,error
+D01,two_call,hier j'ai allé au marché et je suis acheté des pommes,suis allé,pass,"Hier, tu es allé au marché et tu as acheté des pommes ! Qu'est-ce que tu vas préparer de bon avec tous ces fruits ?","[{""original"":""j'ai allé"",""corrected"":""je suis allé"",""explanation"":""Movement verbs like 'allé' use 'être' (suis) instead of 'avoir' (ai)."",""category"":""verb_conjugation""},{""original"":""je suis acheté"",""corrected"":""j'ai acheté"",""explanation"":""Action verbs like 'acheté' use 'avoir' (ai) instead of 'être' (suis)."",""category"":""verb_conjugation""}]",2,"{
+  ""corrections"": [
+    {
+      ""original"": ""j'ai allé"",
+      ""corrected"": ""je suis allé"",
+      ""explanation"": ""Movement verbs like 'allé' use 'être' (suis) instead of 'avoir' (ai)."",
+      ""category"": ""verb_conjugation""
+    },
+    {
+      ""original"": ""je suis acheté"",
+      ""corrected"": ""j'ai acheté"",
+      ""explanation"": ""Action verbs like 'acheté' use 'avoir' (ai) instead of 'être' (suis)."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",207,30,205,149,,,996,1523,,1523,1720,
+D02,two_call,je pense que il est trop tard pour appeler,qu'il,pass,Je pense qu'il est trop tard pour appeler. Tu as peur de réveiller quelqu'un à cette heure-ci ?,"[{""original"":""que il"",""corrected"":""qu'il"",""explanation"":""Use qu' before a word starting with a vowel sound."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que il"",
+      ""corrected"": ""qu'il"",
+      ""explanation"": ""Use qu' before a word starting with a vowel sound."",
+      ""category"": ""other""
+    }
+  ]
+}",204,28,202,64,,,1059,1245,,1245,1335,
+D03,two_call,si tu viens demain on va aller à la plage,none,pass,"C'est une excellente idée, j'espère qu'il fera beau. Tu penses qu'on pourra se baigner ou l'eau sera trop froide ?",[],0,"{""corrections"": []}",204,34,202,6,,,1519,966,,1519,1565,
+D04,two_call,je suis d'accord avec toi mais je pense pas que c'est une bonne idée,soit,pass,Je ne pense pas que ce soit une bonne idée. Pourquoi est-ce que tu hésites à le faire ?,"[{""original"":""je pense pas que c'est"",""corrected"":""je ne pense pas que ce soit"",""explanation"":""Negative opinions require a special verb form after 'que'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""je pense pas que c'est"",
+      ""corrected"": ""je ne pense pas que ce soit"",
+      ""explanation"": ""Negative opinions require a special verb form after 'que'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",212,23,210,76,,,995,1796,,1796,1851,
+D05,two_call,ça fait trois ans que j'habite à paris,none,pass,"C'est super, tu commences à bien connaître la ville alors. Quel est ton quartier préféré pour te promener le week-end ?",[],0,"{""corrections"":[]}",205,28,203,5,,,1038,694,,1038,1092,
+D06,two_call,je me souviens pas de son nom,none,fail,"Je ne me souviens pas de son nom non plus, c'est agaçant. Est-ce que c'est l'acteur qui jouait dans le film que nous avons vu hier ?","[{""original"":""je me souviens pas"",""corrected"":""je ne me souviens pas"",""explanation"":""French negation needs 'ne' before the action word in formal writing."",""category"":""other""}]",1,"{""corrections"":[{""original"":""je me souviens pas"",""corrected"":""je ne me souviens pas"",""explanation"":""French negation needs 'ne' before the action word in formal writing."",""category"":""other""}]}",203,42,201,45,,,1168,1370,,1370,1528,
+D07,two_call,j'ai besoin de parler avec mon manager demain matin,none,pass,C'est pour discuter de quoi exactement ? Est-ce que tu as une présentation importante à lui faire ?,[],0,"{""corrections"": []}",205,22,203,6,,,980,912,,980,1130,
+D08,two_call,elle m'a dit qu'elle va venir mais elle est pas venue,allait,pass,"Elle t'a dit qu'elle viendrait, mais elle n'est pas là ? C'est vraiment dommage, elle t'a donné une excuse au moins ?","[{""original"":""qu'elle va venir"",""corrected"":""qu'elle allait venir"",""explanation"":""Use the 'was going to' form when reporting something said in the past."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""qu'elle va venir"",
+      ""corrected"": ""qu'elle allait venir"",
+      ""explanation"": ""Use the 'was going to' form when reporting something said in the past."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",209,37,207,76,,,1017,1305,,1305,1356,
+D09,two_call,je cherche un appartement qui a deux chambres,none,pass,"C'est un bon projet, tu cherches dans quel quartier exactement ? Est-ce que tu as besoin d'un balcon ou d'un parking aussi ?",[],0,"{""corrections"": []}",202,33,200,6,,,1279,794,,1279,1333,
+D10,two_call,le réunion a commencé en retard parce que le patron était malade,la réunion,pass,"La réunion a commencé en retard parce que le patron était malade. C'est dommage, est-ce que vous avez quand même réussi à finir tout ce qui était prévu ?","[{""original"":""le réunion"",""corrected"":""la réunion"",""explanation"":""Réunion is a feminine word, so use 'la' instead of 'le'."",""category"":""gender_agreement""}]",1,"{""corrections"":[{""original"":""le réunion"",""corrected"":""la réunion"",""explanation"":""Réunion is a feminine word, so use 'la' instead of 'le'."",""category"":""gender_agreement""}]}",206,36,204,41,,,2207,988,,2207,2266,
+D11,two_call,c'est la personne que je t'ai parlé hier,dont,pass,"C'est la personne dont je t'ai parlé hier. Je vois, et qu'est-ce qu'elle t'a dit de beau finalement ?","[{""original"":""que je t'ai parlé"",""corrected"":""dont je t'ai parlé"",""explanation"":""Use 'dont' when the action uses the word 'de'."",""category"":""vocabulary""}]",1,"{""corrections"":[{""original"":""que je t'ai parlé"",""corrected"":""dont je t'ai parlé"",""explanation"":""Use 'dont' when the action uses the word 'de'."",""category"":""vocabulary""}]}",206,33,204,43,,,901,641,,901,991,
+D12,two_call,j'ai mangé beaucoup des fruits ce matin,beaucoup de,pass,"Ah, tu as mangé beaucoup de fruits ce matin ! C'est un petit-déjeuner très sain, quels étaient tes fruits préférés ?","[{""original"":""beaucoup des"",""corrected"":""beaucoup de"",""explanation"":""Use 'de' after quantity words like 'beaucoup', even if the noun is plural."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des"",
+      ""corrected"": ""beaucoup de"",
+      ""explanation"": ""Use 'de' after quantity words like 'beaucoup', even if the noun is plural."",
+      ""category"": ""other""
+    }
+  ]
+}",204,30,202,72,,,1166,1230,,1230,1322,
+D13,two_call,on a visité le musée et puis on est allés manger,none,pass,"C'est super, quel musée avez-vous choisi de visiter ? Est-ce que le repas était bon ?",[],0,"{
+  ""corrections"": []
+}",207,23,205,10,,,849,884,,884,937,
+D14,two_call,je vais te le donner demain si tu veux,none,pass,"C'est parfait, on peut se voir demain après-midi pour ça. Est-ce que tu as une idée de l'heure qui t'arrangerait le mieux ?",[],0,"{
+  ""corrections"": []
+}",203,37,201,10,,,1061,723,,1061,1114,
+S01,two_call,je sais pas trop ce que je vais faire ce week-end,none,pass,C'est vrai que parfois ça fait du bien de ne rien prévoir. Tu as quand même quelques idées en tête ou tu préfères rester tranquillement chez toi ?,[],0,"{""corrections"":[]}",207,33,205,5,,,1415,821,,1415,1529,
+S02,two_call,t'as vu le match hier soir,none,pass,"Oui, je l'ai regardé, c'était vraiment intense jusqu'à la fin. Tu supportais quelle équipe toi ?",[],0,"{
+  ""corrections"": []
+}",202,27,200,10,,,1045,796,,1045,1129,
+S03,two_call,y a un nouveau café qui a ouvert à côté de chez moi,none,pass,"C'est super, est-ce que tu y es déjà allé pour goûter leur café ? L'ambiance a l'air sympa à l'intérieur ?",[],0,"{""corrections"":[]}",207,34,205,5,,,1155,814,,1155,1227,
+S04,two_call,nous on préfère rester à la maison le dimanche,none,pass,"C'est vrai qu'une journée tranquille chez soi, ça fait du bien. Est-ce que vous en profitez pour cuisiner quelque chose de spécial ou pour regarder des films ?",[],0,"{
+  ""corrections"": []
+}",204,38,202,10,,,1038,775,,1038,1091,
+S05,two_call,ce film je l'ai vu trois fois,none,pass,"C'est un excellent film, je comprends pourquoi tu l'as regardé autant de fois. Quel est ton personnage préféré dans l'histoire ?",[],0,"{""corrections"": []}",203,30,201,6,,,1145,1089,,1145,1264,
+S06,two_call,tu vas où ce soir,none,pass,"Je vais dîner en ville avec des amis dans un petit bistrot sympa. Et toi, tu as quelque chose de prévu pour ta soirée ?",[],0,"{
+  ""corrections"": []
+}",199,29,197,10,,,1321,808,,1321,1436,
+S07,two_call,c'est trop bien ce resto,none,pass,"C'est vrai, l'ambiance est super sympa ici. Tu as déjà choisi ce que tu veux manger ?",[],0,"{
+  ""corrections"": []
+}",201,24,199,10,,,985,720,,985,1325,
+S08,two_call,faut que j'y aille sinon je vais rater mon train,none,pass,"Pas de souci, file vite pour ne pas le manquer. Tu pars en voyage pour le week-end ou c'est juste pour le travail ?",[],0,"{
+  ""corrections"": []
+}",209,30,207,10,,,888,653,,888,1029,
+S09,two_call,du coup on se retrouve devant le métro,none,pass,"Ça marche, on se donne rendez-vous à quelle heure exactement ? Est-ce que tu veux qu'on aille prendre un café juste après ?",[],0,"{""corrections"": []}",202,31,200,6,,,1169,689,,1169,1221,
+S10,two_call,en fait j'ai pas compris ce qu'il a dit,none,pass,C'est vrai qu'il parle vraiment vite avec un accent particulier. Est-ce que tu veux que je t'explique le sujet de la discussion ou tu préfères qu'on réécoute ensemble ?,[],0,"{
+  ""corrections"": []
+}",207,42,205,10,,,1158,851,,1158,1240,
+S11,two_call,c'est des amis de la fac,none,fail,"C'est super, vous vous voyez souvent pour sortir en ville ? Est-ce que vous étudiez la même chose ?","[{""original"":""c'est des amis"",""corrected"":""ce sont des amis"",""explanation"":""Use 'ce sont' for plural things or people."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""c'est des amis"",
+      ""corrected"": ""ce sont des amis"",
+      ""explanation"": ""Use 'ce sont' for plural things or people."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",202,26,200,70,,,965,1281,,1281,1438,
+S12,two_call,ça te dit d'aller boire un verre après le boulot,none,pass,"C'est une super idée, je suis partant. On se retrouve à quel endroit ?",[],0,"{
+  ""corrections"": []
+}",207,18,205,10,,,810,902,,902,963,
+S13,two_call,t'as allé où hier soir,es allé,pass,"Tu es allé où hier soir ? Moi, je suis resté tranquillement à la maison pour regarder un film. Tu es sorti avec des amis ou tu as préféré rester au calme ?","[{""original"":""t'as allé"",""corrected"":""tu es allé"",""explanation"":""Movement verbs like 'aller' use 'être' instead of 'avoir' for the past."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""t'as allé"",
+      ""corrected"": ""tu es allé"",
+      ""explanation"": ""Movement verbs like 'aller' use 'être' instead of 'avoir' for the past."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",201,37,199,76,,,1273,1349,,1349,1482,
+S14,two_call,je sais pas qu'est-ce que tu veux manger,ce que,pass,"Je ne sais pas ce que tu veux manger. Moi, j'ai une petite faim pour des crêpes, ça te dirait d'aller au café du coin ?","[{""original"":""qu'est-ce que"",""corrected"":""ce que"",""explanation"":""Use 'ce que' for 'what' inside a sentence, not for questions."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""qu'est-ce que"",
+      ""corrected"": ""ce que"",
+      ""explanation"": ""Use 'ce que' for 'what' inside a sentence, not for questions."",
+      ""category"": ""grammar""
+    }
+  ]
+}",206,37,204,72,,,1083,1270,,1270,1330,
+S15,two_call,y a beaucoup des gens dans le métro ce matin,beaucoup de gens,pass,Il y a beaucoup de monde dans le métro ce matin. Est-ce que tu as réussi à trouver une place pour t'asseoir quand même ?,"[{""original"":""beaucoup des gens"",""corrected"":""beaucoup de gens"",""explanation"":""Use 'de' instead of 'des' after words showing quantity like 'beaucoup'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des gens"",
+      ""corrected"": ""beaucoup de gens"",
+      ""explanation"": ""Use 'de' instead of 'des' after words showing quantity like 'beaucoup'."",
+      ""category"": ""other""
+    }
+  ]
+}",204,31,202,74,,,987,1153,,1153,1235,
+S16,two_call,faut que je vais au boulot demain,aille,pass,Il faut que j'aille au boulot demain. Est-ce que tu as des projets intéressants pour ta soirée avant de reprendre le travail ?,"[{""original"":""faut que je vais"",""corrected"":""faut que j'aille"",""explanation"":""After 'il faut que', use the special form for necessity."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""faut que je vais"",
+      ""corrected"": ""faut que j'aille"",
+      ""explanation"": ""After 'il faut que', use the special form for necessity."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",203,30,201,74,,,980,1168,,1168,1225,
+S17,two_call,j'ai pas de l'argent sur moi,d'argent,pass,"Je n'ai pas d'argent sur moi non plus, c'est souvent le cas avec les paiements par carte. Est-ce que tu as l'habitude de payer avec ton téléphone ou tu préfères utiliser du liquide ?","[{""original"":""de l'argent"",""corrected"":""d'argent"",""explanation"":""Use 'de' instead of 'de l'' after a negative like 'pas'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""de l'argent"",
+      ""corrected"": ""d'argent"",
+      ""explanation"": ""Use 'de' instead of 'de l'' after a negative like 'pas'."",
+      ""category"": ""other""
+    }
+  ]
+}",204,48,202,72,,,1120,1213,,1213,1327,
+S18,two_call,nous on a allé au cinéma hier,est allé,pass,"Ah, vous êtes allés au cinéma hier ! C'était quel film que vous avez vu ?","[{""original"":""on a allé"",""corrected"":""on est allés"",""explanation"":""Movement verbs like 'aller' use 'être' instead of 'avoir'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""on a allé"",
+      ""corrected"": ""on est allés"",
+      ""explanation"": ""Movement verbs like 'aller' use 'être' instead of 'avoir'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",201,20,199,73,,,951,1666,,1666,1842,
+S19,two_call,on se voit à la weekend,le week-end,fail,On se voit ce week-end ! Tu as prévu quelque chose de spécial pour samedi ou dimanche ?,"[{""original"":""à la weekend"",""corrected"":""ce week-end"",""explanation"":""Use 'ce' for 'this' and 'week-end' is masculine."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à la weekend"",
+      ""corrected"": ""ce week-end"",
+      ""explanation"": ""Use 'ce' for 'this' and 'week-end' is masculine."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",200,20,198,73,,,902,1203,,1203,1252,
+S20,two_call,tu veux venir avec moi ou tu préfères rester à maison,à la maison,pass,"Tu préfères rester à la maison ? Je viendrais bien avec toi, on va où exactement ?","[{""original"":""à maison"",""corrected"":""à la maison"",""explanation"":""Use 'à la' before the word 'maison' to say 'at home'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à maison"",
+      ""corrected"": ""à la maison"",
+      ""explanation"": ""Use 'à la' before the word 'maison' to say 'at home'."",
+      ""category"": ""other""
+    }
+  ]
+}",206,21,204,71,,,737,1435,,1435,1552,

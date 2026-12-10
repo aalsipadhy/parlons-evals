@@ -1,0 +1,88 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+D01,hier j'ai allé au marché et je suis acheté des pommes,suis allé,pass,"C'est super, mais on dit plutôt je suis allé et j'ai acheté. Qu'est-ce que tu vas préparer avec toutes ces pommes ?","[{""original"":""j'ai allé"",""corrected"":""je suis allé"",""explanation"":""The verb 'aller' uses the auxiliary 'être' in the passé composé."",""category"":""verb_conjugation""},{""original"":""je suis acheté"",""corrected"":""j'ai acheté"",""explanation"":""The verb 'acheter' uses the auxiliary 'avoir' in the passé composé."",""category"":""verb_conjugation""}]",2,"{
+  ""corrections"": [
+    {
+      ""original"": ""j'ai allé"",
+      ""corrected"": ""je suis allé"",
+      ""explanation"": ""The verb 'aller' uses the auxiliary 'être' in the passé composé."",
+      ""category"": ""verb_conjugation""
+    },
+    {
+      ""original"": ""je suis acheté"",
+      ""corrected"": ""j'ai acheté"",
+      ""explanation"": ""The verb 'acheter' uses the auxiliary 'avoir' in the passé composé."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",71,32,146,133,1769,2552,
+D02,je pense que il est trop tard pour appeler,qu'il,pass,"Tu as raison, il est déjà un peu tard et les gens dorment peut-être. Tu voulais appeler qui exactement ?","[{""original"":""que il"",""corrected"":""qu'il"",""explanation"":""Contraction of 'que' before a vowel is mandatory."",""category"":""other""}]",1,"{""corrections"":[{""original"":""que il"",""corrected"":""qu'il"",""explanation"":""Contraction of 'que' before a vowel is mandatory."",""category"":""other""}]}",68,26,143,35,1712,1846,
+D03,si tu viens demain on va aller à la plage,none,pass,"C'est une excellente idée, j'adore l'océan. Est-ce que tu penses qu'il va faire assez chaud pour se baigner ?",[],0,"{""corrections"": []}",68,35,143,6,1122,1229,
+D04,je suis d'accord avec toi mais je pense pas que c'est une bonne idée,soit,pass,"Je comprends tout à fait ton point de vue, c'est vrai que c'est risqué. Selon toi, quelle serait la meilleure solution pour éviter les problèmes ?","[{""original"":""je pense pas que c'est"",""corrected"":""je ne pense pas que ce soit"",""explanation"":""Negative verbs of opinion require the subjunctive mood and the 'ne' for formal negation."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""je pense pas que c'est"",
+      ""corrected"": ""je ne pense pas que ce soit"",
+      ""explanation"": ""Negative verbs of opinion require the subjunctive mood and the 'ne' for formal negation."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",76,34,151,81,1207,1291,
+D05,ça fait trois ans que j'habite à paris,none,pass,"C'est super, tu dois bien connaître la ville maintenant. Quel est ton quartier préféré pour te promener le week-end ?",[],0,"{""corrections"": []}",69,27,144,6,1104,1162,
+D06,je me souviens pas de son nom,none,fail,"C'est pas grave, ça m'arrive tout le temps aussi. Tu parles d'un acteur ou de quelqu'un que tu connais personnellement ?","[{""original"":""je me souviens pas"",""corrected"":""je ne me souviens pas"",""explanation"":""In formal written French, the 'ne' part of the negation is required, though often dropped in speech."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""je me souviens pas"",
+      ""corrected"": ""je ne me souviens pas"",
+      ""explanation"": ""In formal written French, the 'ne' part of the negation is required, though often dropped in speech."",
+      ""category"": ""other""
+    }
+  ]
+}",67,34,142,82,1600,1655,
+D07,j'ai besoin de parler avec mon manager demain matin,none,pass,C'est souvent un moment un peu stressant. Est-ce que tu veux discuter d'un projet particulier ou d'une augmentation ?,[],0,"{
+  ""corrections"": []
+}",69,29,144,10,1109,1183,
+D08,elle m'a dit qu'elle va venir mais elle est pas venue,allait,pass,"C'est vraiment frustrant quand ça arrive, surtout si tu l'attendais avec impatience. Est-ce qu'elle t'a donné une raison ou elle a juste disparu ?","[{""original"":""qu'elle va venir"",""corrected"":""qu'elle allait venir"",""explanation"":""Reported speech in the past requires the conditional or imperfect instead of the present/future to maintain tense harmony."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""qu'elle va venir"",
+      ""corrected"": ""qu'elle allait venir"",
+      ""explanation"": ""Reported speech in the past requires the conditional or imperfect instead of the present/future to maintain tense harmony."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",73,38,148,82,1329,1462,
+D09,je cherche un appartement qui a deux chambres,none,pass,"C'est un bon projet, tu cherches dans quel quartier précisément ? Est-ce que tu as besoin d'un balcon ou d'un parking aussi ?",[],0,"{""corrections"": []}",66,33,141,6,1396,1446,
+D10,le réunion a commencé en retard parce que le patron était malade,la réunion,pass,C'est embêtant quand ça arrive. Est-ce que la réunion a quand même duré longtemps ou vous avez pu finir rapidement ?,"[{""original"":""le réunion"",""corrected"":""la réunion"",""explanation"":""'Réunion' is a feminine noun."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""le réunion"",
+      ""corrected"": ""la réunion"",
+      ""explanation"": ""'Réunion' is a feminine noun."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",70,29,145,61,1181,1239,
+D11,c'est la personne que je t'ai parlé hier,dont,pass,"C'est vrai, je me rappelle maintenant. Tu veux dire que c'est la personne dont tu m'as parlé hier ?","[{""original"":""que je t'ai parlé"",""corrected"":""dont je t'ai parlé"",""explanation"":""The verb 'parler' takes the preposition 'de' (parler de quelqu'un), so the relative pronoun must be 'dont' instead of 'que'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je t'ai parlé"",
+      ""corrected"": ""dont je t'ai parlé"",
+      ""explanation"": ""The verb 'parler' takes the preposition 'de' (parler de quelqu'un), so the relative pronoun must be 'dont' instead of 'que'."",
+      ""category"": ""other""
+    }
+  ]
+}",70,27,145,94,1285,1344,
+D12,j'ai mangé beaucoup des fruits ce matin,beaucoup de,pass,"C'est super, rien de tel pour faire le plein d'énergie. Quels fruits as-tu choisis pour ton petit-déjeuner ?","[{""original"":""beaucoup des fruits"",""corrected"":""beaucoup de fruits"",""explanation"":""After an adverb of quantity like 'beaucoup', 'de' is used instead of the partitive 'des' (unless it means 'of the')."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des fruits"",
+      ""corrected"": ""beaucoup de fruits"",
+      ""explanation"": ""After an adverb of quantity like 'beaucoup', 'de' is used instead of the partitive 'des' (unless it means 'of the')."",
+      ""category"": ""other""
+    }
+  ]
+}",68,30,143,87,1053,1193,
+D13,on a visité le musée et puis on est allés manger,none,pass,"C'est super, quel musée avez-vous visité ? J'espère que vous avez bien mangé après cette longue marche.",[],0,"{""corrections"": []}",71,27,146,6,1024,1126,
+D14,je vais te le donner demain si tu veux,none,pass,"C'est super gentil, merci beaucoup. Est-ce qu'on se voit au même endroit que d'habitude pour que tu me le donnes ?",[],0,"{
+  ""corrections"": []
+}",67,32,142,10,1461,1516,

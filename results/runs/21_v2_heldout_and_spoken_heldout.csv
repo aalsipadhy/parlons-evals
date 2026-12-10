@@ -1,0 +1,74 @@
+﻿id,mode,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,merged_input_tokens,merged_output_tokens,reply_latency_ms,corrections_latency_ms,merged_latency_ms,total_latency_ms,roundtrip_ms,error
+H01,two_call,j'ai grandi à canada,au canada,pass,"Ah, tu as grandi au Canada ! Dans quelle ville est-ce que c'était ?","[{""original"":""à canada"",""corrected"":""au canada"",""explanation"":""Use 'au' for most countries that do not end in 'e'."",""category"":""other""}]",1,"{""corrections"":[{""original"":""à canada"",""corrected"":""au canada"",""explanation"":""Use 'au' for most countries that do not end in 'e'."",""category"":""other""}]}",200,19,198,37,,,1144,1316,,1316,1796,
+H02,two_call,nous avons resté à la maison tout le weekend,sommes restés,pass,"Ah, on est restés à la maison tout le week-end ! Tu as profité de ce temps libre pour te reposer ou pour faire un peu de ménage ?","[{""original"":""nous avons resté"",""corrected"":""nous sommes restés"",""explanation"":""Use 'être' for the verb 'rester' in the past."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""nous avons resté"",
+      ""corrected"": ""nous sommes restés"",
+      ""explanation"": ""Use 'être' for the verb 'rester' in the past."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",204,36,202,72,,,1212,1294,,1294,1344,
+H03,two_call,mon frère est plus grand que je,que moi,pass,Ton frère est plus grand que toi ! Est-ce qu'il joue au basket ou à un autre sport ?,"[{""original"":""que je"",""corrected"":""que moi"",""explanation"":""Use 'moi' instead of 'je' after 'que' in a comparison."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je"",
+      ""corrected"": ""que moi"",
+      ""explanation"": ""Use 'moi' instead of 'je' after 'que' in a comparison."",
+      ""category"": ""other""
+    }
+  ]
+}",201,23,199,68,,,966,1434,,1434,1576,
+H04,two_call,quand j'étais petite je vais à l'école à pied,allais,pass,"Quand tu étais petite, tu allais à l'école à pied. Est-ce que c'était loin de ta maison ?","[{""original"":""je vais"",""corrected"":""j'allais"",""explanation"":""Use the past form for a repeated habit in the past."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""je vais"",
+      ""corrected"": ""j'allais"",
+      ""explanation"": ""Use the past form for a repeated habit in the past."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",208,28,206,68,,,1123,1005,,1123,1216,
+H05,two_call,je m'intéresse pour la musique classique,intéresse à,pass,"Ah, tu t'intéresses à la musique classique ! Quel est ton compositeur ou ton instrument préféré ?","[{""original"":""m'intéresse pour"",""corrected"":""m'intéresse à"",""explanation"":""The verb s'intéresser always uses the word 'à' not 'pour'."",""category"":""idiom_slang""}]",1,"{""corrections"":[{""original"":""m'intéresse pour"",""corrected"":""m'intéresse à"",""explanation"":""The verb s'intéresser always uses the word 'à' not 'pour'."",""category"":""idiom_slang""}]}",203,22,201,49,,,890,867,,890,941,
+H06,two_call,on se voit demain devant la gare vers midi,none,pass,"C'est parfait, ça me convient très bien. Est-ce que tu veux qu'on aille manger un morceau dans le quartier après ?",[],0,"{""corrections"": []}",203,30,201,6,,,1137,960,,1137,1208,
+H07,two_call,j'aimerais bien partir en vacances en Italie cet été,none,pass,C'est une excellente idée car l'Italie est magnifique à cette période de l'année. Tu as déjà choisi une ville ou une région spécifique à visiter ?,[],0,"{""corrections"":[]}",206,33,204,5,,,1175,835,,1175,1285,
+H08,two_call,il pleut depuis ce matin donc je reste chez moi,none,pass,"C'est vrai qu'avec ce temps, on est mieux au chaud à la maison. Tu vas en profiter pour lire un livre ou regarder un film ?",[],0,"{
+  ""corrections"": []
+}",205,32,203,12,,,1329,969,,1329,1480,
+H09,two_call,c'est le livre dont je t'ai parlé,none,pass,"C'est vrai, il a l'air passionnant. Est-ce que tu as déjà commencé à lire le premier chapitre ?",[],0,"{""corrections"": []}",205,27,203,6,,,1103,819,,1103,1156,
+H10,two_call,est-ce que tu as déjà mangé dans ce restaurant,none,pass,"Non, je n'y suis jamais allé mais j'en ai entendu beaucoup de bien. Tu y as mangé récemment ou tu prévois d'y aller bientôt ?",[],0,"{
+  ""corrections"": []
+}",206,36,204,10,,,1368,942,,1368,1426,
+P01,two_call,j'ai trop la flemme de sortir ce soir,none,pass,"C'est compréhensible, parfois ça fait du bien de rester tranquille chez soi. Tu as prévu de regarder un film ou de lire un peu à la place ?",[],0,"{
+  ""corrections"": []
+}",205,33,203,10,,,1088,722,,1088,1146,
+P02,two_call,il est où ton frère,none,pass,"Il est à Lyon pour ses études en ce moment. Et toi, tu as des frères ou des sœurs ?",[],0,"{
+  ""corrections"": []
+}",199,22,197,10,,,1164,1004,,1164,1287,
+P03,two_call,t'inquiète je m'en occupe,none,pass,"C'est super, merci beaucoup pour ton aide. Qu'est-ce que tu as prévu de faire exactement pour régler ça ?",[],0,"{""corrections"":[]}",203,27,201,5,,,1001,682,,1001,1052,
+P04,two_call,on s'appelle demain si t'es dispo,none,pass,"Ça marche, je suis libre en fin d'après-midi vers dix-sept heures. Quel moment te convient le mieux pour discuter ?",[],0,"{""corrections"": []}",205,28,203,6,,,1151,916,,1151,1301,
+P05,two_call,c'est pas grave on fera ça une autre fois,none,pass,"Pas de souci, on trouvera un autre moment. Tu es plutôt libre en semaine ou le week-end d'habitude ?",[],0,"{
+  ""corrections"": []
+}",205,26,203,10,,,1139,1179,,1179,1233,
+P06,two_call,j'ai pas des frères,pas de frères,pass,"Ah, tu n'as pas de frères ! Est-ce que tu as des sœurs ou est-ce que tu es enfant unique ?","[{""original"":""pas des frères"",""corrected"":""pas de frères"",""explanation"":""Use 'de' instead of 'des' after a negative like 'pas'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""pas des frères"",
+      ""corrected"": ""pas de frères"",
+      ""explanation"": ""Use 'de' instead of 'des' after a negative like 'pas'."",
+      ""category"": ""other""
+    }
+  ]
+}",200,28,198,70,,,898,1298,,1298,1429,
+P07,two_call,tu peux m'aider je comprends pas le exercice,l'exercice,pass,Tu veux dire que tu ne comprends pas l'exercice ? Dis-moi ce qui te bloque et on va regarder ça ensemble.,"[{""original"":""le exercice"",""corrected"":""l'exercice"",""explanation"":""Use l' before words starting with a vowel sound."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""le exercice"",
+      ""corrected"": ""l'exercice"",
+      ""explanation"": ""Use l' before words starting with a vowel sound."",
+      ""category"": ""other""
+    }
+  ]
+}",204,26,202,63,,,1064,1277,,1277,1345,
+P08,two_call,hier on est resté à la maison parce que il pleuvait,qu'il,pass,"C'est dommage, mais c'est vrai qu'il a fait un temps affreux toute la journée. Qu'est-ce que tu as fait pour t'occuper à l'intérieur ?","[{""original"":""parce que il"",""corrected"":""parce qu'il"",""explanation"":""Use an apostrophe when 'que' is followed by a vowel."",""category"":""other""}]",1,"{""corrections"":[{""original"":""parce que il"",""corrected"":""parce qu'il"",""explanation"":""Use an apostrophe when 'que' is followed by a vowel."",""category"":""other""}]}",208,43,206,41,,,1027,1356,,1356,1416,

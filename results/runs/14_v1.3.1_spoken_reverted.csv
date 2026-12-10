@@ -1,0 +1,114 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+S01,je sais pas trop ce que je vais faire ce week-end,none,pass,"C'est souvent comme ça, on a parfois besoin de décompresser sans rien prévoir. Est-ce que tu as quand même quelques idées ou des envies particulières ?",[],0,"{
+  ""corrections"": []
+}",260,35,205,10,1110,1202,
+S02,t'as vu le match hier soir,none,pass,"Ouais, je l'ai regardé, c'était vraiment intense jusqu'à la fin. Tu supportais quelle équipe toi ?",[],0,"{""corrections"":[]}",255,28,200,5,1128,1192,
+S03,y a un nouveau café qui a ouvert à côté de chez moi,none,pass,"C'est super, tu as déjà eu l'occasion d'aller le tester ? J'adore découvrir des nouveaux endroits pour prendre un petit expresso le matin.",[],0,"{
+  ""corrections"": []
+}",260,34,205,10,1195,1265,
+S04,nous on préfère rester à la maison le dimanche,none,pass,C'est vrai que c'est agréable de se détendre un peu. Vous aimez cuisiner ou plutôt regarder des films ?,[],0,"{
+  ""corrections"": []
+}",257,27,202,10,876,975,
+S05,ce film je l'ai vu trois fois,none,pass,"C'est un excellent film, je comprends pourquoi tu l'aimes autant. Qu'est-ce qui t'a le plus marqué dans l'histoire ?",[],0,"{""corrections"": []}",256,34,201,6,992,1126,
+S06,tu vas où ce soir,none,pass,"Je reste tranquillement chez moi pour regarder un film. Et toi, tu as prévu de sortir ou tu restes au calme ?",[],0,"{
+  ""corrections"": []
+}",252,26,197,10,1141,1230,
+S07,c'est trop bien ce resto,none,pass,"C'est vrai, l'ambiance est super sympa ici. Tu as déjà choisi ce que tu veux manger ?",[],0,"{
+  ""corrections"": []
+}",254,24,199,10,1225,1328,
+S08,faut que j'y aille sinon je vais rater mon train,none,pass,"Pas de souci, tu vas où de beau ? J'espère que tu vas l'avoir à temps !",[],0,"{
+  ""corrections"": []
+}",262,22,207,10,1135,1231,
+S09,du coup on se retrouve devant le métro,none,pass,"Ça marche, c'est un bon point de rendez-vous. Tu penses arriver vers quelle heure ?",[],0,"{""corrections"": []}",255,22,200,6,986,1041,
+S10,en fait j'ai pas compris ce qu'il a dit,none,pass,C'est vrai qu'il parle super vite et il mâche un peu ses mots. Tu veux que je te répète l'essentiel plus doucement ?,[],0,"{""corrections"": []}",260,35,205,6,1228,1294,
+S11,c'est des amis de la fac,none,fail,"C'est génial, vous étiez dans la même filière ? Tu les vois souvent pour sortir en ville ?","[{""original"":""c'est des"",""corrected"":""ce sont des"",""explanation"":""Use the plural form when talking about multiple people."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""c'est des"",
+      ""corrected"": ""ce sont des"",
+      ""explanation"": ""Use the plural form when talking about multiple people."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",255,24,200,67,1138,1247,
+S12,ça te dit d'aller boire un verre après le boulot,none,pass,"C'est une super idée, je finis vers dix-huit heures. Tu connais un endroit sympa dans le quartier ?",[],0,"{""corrections"": []}",260,27,205,6,1103,1241,
+S13,t'as allé où hier soir,es allé,pass,"Tu es allé où hier soir ? Moi, je suis resté tranquillement à la maison pour regarder un film.","[{""original"":""t'as allé"",""corrected"":""tu es allé"",""explanation"":""The verb 'aller' uses 'être' (to be) as a helper verb."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""t'as allé"",
+      ""corrected"": ""tu es allé"",
+      ""explanation"": ""The verb 'aller' uses 'être' (to be) as a helper verb."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",254,23,199,75,1126,1194,
+S14,je sais pas qu'est-ce que tu veux manger,ce que,pass,"Je ne sais pas ce que tu veux manger. Moi, j'ai envie d'un truc simple, comme une pizza ou des pâtes. Et toi, tu préfères manger léger ou quelque chose de plus copieux ?","[{""original"":""qu'est-ce que"",""corrected"":""ce que"",""explanation"":""Use 'ce que' instead of the question form inside a statement."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""qu'est-ce que"",
+      ""corrected"": ""ce que"",
+      ""explanation"": ""Use 'ce que' instead of the question form inside a statement."",
+      ""category"": ""other""
+    }
+  ]
+}",259,46,204,69,1261,1357,
+S15,y a beaucoup des gens dans le métro ce matin,beaucoup de gens,pass,"Il y a beaucoup de gens dans le métro ce matin ! C'est souvent comme ça à l'heure de pointe, tu vas au travail ?","[{""original"":""beaucoup des gens"",""corrected"":""beaucoup de gens"",""explanation"":""Use 'de' after 'beaucoup' instead of 'des' for 'many'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""beaucoup des gens"",
+      ""corrected"": ""beaucoup de gens"",
+      ""explanation"": ""Use 'de' after 'beaucoup' instead of 'des' for 'many'."",
+      ""category"": ""other""
+    }
+  ]
+}",257,30,202,74,1410,1468,
+S16,faut que je vais au boulot demain,aille,pass,"Il faut que j'aille au boulot demain. C'est quoi tes horaires en général, tu commences tôt ?","[{""original"":""faut que je vais"",""corrected"":""faut que j'aille"",""explanation"":""After 'il faut que', use the special mood for necessity."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""faut que je vais"",
+      ""corrected"": ""faut que j'aille"",
+      ""explanation"": ""After 'il faut que', use the special mood for necessity."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",256,24,201,74,1296,1398,
+S17,j'ai pas de l'argent sur moi,d'argent,pass,"Ah, tu n'as pas d'argent sur toi ! Est-ce que tu as besoin de trouver un distributeur automatique dans le quartier ?","[{""original"":""pas de l'argent"",""corrected"":""pas d'argent"",""explanation"":""Use 'de' instead of 'de le/la/les' after a negative word like 'pas'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""pas de l'argent"",
+      ""corrected"": ""pas d'argent"",
+      ""explanation"": ""Use 'de' instead of 'de le/la/les' after a negative word like 'pas'."",
+      ""category"": ""other""
+    }
+  ]
+}",257,30,202,79,1469,1643,
+S18,nous on a allé au cinéma hier,est allé,pass,On est allés au cinéma hier. Quel film est-ce que vous avez vu ?,"[{""original"":""on a allé"",""corrected"":""on est allé"",""explanation"":""The verb aller uses 'être' as its helping verb, not 'avoir'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""on a allé"",
+      ""corrected"": ""on est allé"",
+      ""explanation"": ""The verb aller uses 'être' as its helping verb, not 'avoir'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",254,18,199,73,1222,1284,
+S19,on se voit à la weekend,le week-end,fail,On se voit au week-end ! Tu as déjà prévu de faire quelque chose de spécial ?,"[{""original"":""à la weekend"",""corrected"":""ce week-end"",""explanation"":""Use 'ce' for 'this' and remember that 'week-end' is a masculine word."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à la weekend"",
+      ""corrected"": ""ce week-end"",
+      ""explanation"": ""Use 'ce' for 'this' and remember that 'week-end' is a masculine word."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",253,19,198,77,1312,1476,
+S20,tu veux venir avec moi ou tu préfères rester à maison,à la maison,pass,"Tu préfères rester à la maison ? Moi, je suis déjà prête, donc je t'accompagne avec plaisir. On va où exactement ?","[{""original"":""à maison"",""corrected"":""à la maison"",""explanation"":""Use 'à la maison' to say 'at home'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à maison"",
+      ""corrected"": ""à la maison"",
+      ""explanation"": ""Use 'à la maison' to say 'at home'."",
+      ""category"": ""other""
+    }
+  ]
+}",259,29,204,65,1624,1739,

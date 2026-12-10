@@ -1,0 +1,163 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+E01,J'ai acheté une nouveau voiture.,nouvelle voiture,pass,Tu as acheté une nouvelle voiture ! C'est quel modèle alors ?,"[{""original"":""une nouveau voiture"",""corrected"":""une nouvelle voiture"",""explanation"":""Use the feminine form 'nouvelle' because 'voiture' is a feminine word."",""category"":""gender_agreement""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""une nouveau voiture"",
+      ""corrected"": ""une nouvelle voiture"",
+      ""explanation"": ""Use the feminine form 'nouvelle' because 'voiture' is a feminine word."",
+      ""category"": ""gender_agreement""
+    }
+  ]
+}",202,14,200,73,1184,1333,
+E02,Je vais à le cinéma ce soir.,au cinéma,fail,Tu vas au cinéma ce soir ! Quel film est-ce que tu vas aller voir ?,"[{""original"":""à le"",""corrected"":""au"",""explanation"":""Combine 'à' and 'le' into 'au' when followed by a masculine word."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à le"",
+      ""corrected"": ""au"",
+      ""explanation"": ""Combine 'à' and 'le' into 'au' when followed by a masculine word."",
+      ""category"": ""other""
+    }
+  ]
+}",202,18,200,69,1070,1140,
+E03,"Hier, j'ai allé au bureau.",suis allé,pass,"Hier, je suis allé au bureau. Est-ce que tu as eu beaucoup de travail ou c'était plutôt tranquille ?","[{""original"":""j'ai allé"",""corrected"":""je suis allé"",""explanation"":""Movement verbs like 'allé' use 'être' (suis) instead of 'avoir' (ai)."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""j'ai allé"",
+      ""corrected"": ""je suis allé"",
+      ""explanation"": ""Movement verbs like 'allé' use 'être' (suis) instead of 'avoir' (ai)."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",203,25,201,81,1398,1599,
+E04,Elle est arrivé en retard.,arrivée,pass,Elle est arrivée en retard. Est-ce que tu sais pourquoi elle n'était pas à l'heure ?,"[{""original"":""Elle est arrivé"",""corrected"":""Elle est arrivée"",""explanation"":""Add an 'e' because the person described is female."",""category"":""gender_agreement""}]",1,"{""corrections"":[{""original"":""Elle est arrivé"",""corrected"":""Elle est arrivée"",""explanation"":""Add an 'e' because the person described is female."",""category"":""gender_agreement""}]}",200,23,198,38,1018,1090,
+E05,J'habite à France depuis deux ans.,en France,pass,"Ah, tu habites en France depuis deux ans ! C'est super, dans quelle ville est-ce que tu es installé ?","[{""original"":""à France"",""corrected"":""en France"",""explanation"":""Use 'en' for countries that are feminine or start with a vowel."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""à France"",
+      ""corrected"": ""en France"",
+      ""explanation"": ""Use 'en' for countries that are feminine or start with a vowel."",
+      ""category"": ""other""
+    }
+  ]
+}",204,27,202,66,1420,1479,
+E06,Je ne aime pas le café.,n'aime,pass,"Je n'aime pas le café ! C'est vrai que c'est un goût particulier, tu préfères boire du thé ou du chocolat chaud le matin ?","[{""original"":""Je ne aime pas"",""corrected"":""Je n'aime pas"",""explanation"":""'Ne' becomes 'n' before a vowel."",""category"":""pronunciation""}]",1,"{""corrections"":[{""original"":""Je ne aime pas"",""corrected"":""Je n'aime pas"",""explanation"":""'Ne' becomes 'n' before a vowel."",""category"":""pronunciation""}]}",201,33,199,39,1310,1459,
+E07,Je n'ai pas de la patience.,pas de patience,pass,"Tu n'as pas de patience ? C'est vrai que c'est parfois difficile de rester calme, alors qu'est-ce qui t'énerve le plus en général ?","[{""original"":""pas de la patience"",""corrected"":""pas de patience"",""explanation"":""Use 'pas de' when saying you do not have something."",""category"":""other""}]",1,"{""corrections"":[{""original"":""pas de la patience"",""corrected"":""pas de patience"",""explanation"":""Use 'pas de' when saying you do not have something."",""category"":""other""}]}",203,39,201,38,1082,1148,
+E08,Nous allons mange au restaurant.,allons manger,pass,"Ah, vous allez manger au restaurant ! C'est une excellente idée, qu'est-ce que vous comptez commander ?","[{""original"":""allons mange"",""corrected"":""allons manger"",""explanation"":""Use the infinitive (the to-form) after the verb aller."",""category"":""verb_conjugation""}]",1,"{""corrections"":[{""original"":""allons mange"",""corrected"":""allons manger"",""explanation"":""Use the infinitive (the to-form) after the verb aller."",""category"":""verb_conjugation""}]}",200,26,198,42,930,1111,
+E09,J'ai travaillé ici depuis deux ans.,travaille ici depuis,fail,"Tu travailles ici depuis deux ans. C'est une longue période, est-ce que tu te plais toujours autant dans ton poste ?","[{""original"":""J'ai travaillé"",""corrected"":""Je travaille"",""explanation"":""Use the present tense for an action that is still happening."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""J'ai travaillé"",
+      ""corrected"": ""Je travaille"",
+      ""explanation"": ""Use the present tense for an action that is still happening."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",203,28,201,68,1103,1190,
+E10,J'ai un rouge sac.,sac rouge,pass,"Tu as un sac rouge ! C'est une super couleur, est-ce que tu l'utilises pour aller au travail ou pour voyager ?","[{""original"":""un rouge sac"",""corrected"":""un sac rouge"",""explanation"":""In French, most color words must come after the noun."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""un rouge sac"",
+      ""corrected"": ""un sac rouge"",
+      ""explanation"": ""In French, most color words must come after the noun."",
+      ""category"": ""other""
+    }
+  ]
+}",201,30,199,65,1370,1431,
+E11,Il faut que je vais au bureau.,aille,pass,Il faut que j'aille au bureau. Tu as beaucoup de travail à finir aujourd'hui ou c'est une journée plutôt calme ?,"[{""original"":""que je vais"",""corrected"":""que j'aille"",""explanation"":""Use a different verb form after the phrase 'il faut que'."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""que je vais"",
+      ""corrected"": ""que j'aille"",
+      ""explanation"": ""Use a different verb form after the phrase 'il faut que'."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",202,28,200,71,1310,1468,
+E12,Je le téléphone tous les jours.,lui téléphone,pass,Tu lui téléphones tous les jours ! C'est super d'avoir des nouvelles régulières de tes amis. Est-ce que vous parlez longtemps au téléphone ?,"[{""original"":""le téléphone"",""corrected"":""lui téléphone"",""explanation"":""Use 'lui' because you call 'to' someone in French."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""le téléphone"",
+      ""corrected"": ""lui téléphone"",
+      ""explanation"": ""Use 'lui' because you call 'to' someone in French."",
+      ""category"": ""other""
+    }
+  ]
+}",201,34,199,65,1060,1122,
+E13,Je suis 27 ans.,ai 27 ans,pass,"Tu as vingt-sept ans ! Et qu'est-ce que tu fais dans la vie, tu travailles ou tu étudies encore ?","[{""original"":""suis 27 ans"",""corrected"":""ai 27 ans"",""explanation"":""In French, you 'have' years, you are not the years themselves."",""category"":""idiom_slang""}]",1,"{""corrections"":[{""original"":""suis 27 ans"",""corrected"":""ai 27 ans"",""explanation"":""In French, you 'have' years, you are not the years themselves."",""category"":""idiom_slang""}]}",201,30,199,49,1028,1091,
+E14,Je fais une décision.,prends une décision,pass,"Ah, tu prends une décision ! Est-ce que c'est quelque chose d'important pour tes projets de vacances ?","[{""original"":""fais une décision"",""corrected"":""prends une décision"",""explanation"":""In French, we 'take' a decision rather than 'make' it."",""category"":""idiom_slang""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""fais une décision"",
+      ""corrected"": ""prends une décision"",
+      ""explanation"": ""In French, we 'take' a decision rather than 'make' it."",
+      ""category"": ""idiom_slang""
+    }
+  ]
+}",199,26,197,75,986,1052,
+E15,Les enfant jouent dans le parc.,enfants,pass,"Les enfants jouent dans le parc. C'est vrai qu'il fait beau aujourd'hui, tu aimes bien aller te promener dehors quand il y a du soleil ?","[{""original"":""Les enfant"",""corrected"":""Les enfants"",""explanation"":""Add an 's' to 'enfant' because 'les' shows there are multiple children."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""Les enfant"",
+      ""corrected"": ""Les enfants"",
+      ""explanation"": ""Add an 's' to 'enfant' because 'les' shows there are multiple children."",
+      ""category"": ""other""
+    }
+  ]
+}",201,36,199,70,1198,1316,
+E16,"Si j'aurais le temps, je viendrais.",avais,pass,"Si j'avais le temps, je viendrais. Qu'est-ce que tu aimerais faire si tu avais un après-midi de libre cette semaine ?","[{""original"":""Si j'aurais"",""corrected"":""Si j'avais"",""explanation"":""Use the 'imparfait' past tense after 'si' for hypothetical situations."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""Si j'aurais"",
+      ""corrected"": ""Si j'avais"",
+      ""explanation"": ""Use the 'imparfait' past tense after 'si' for hypothetical situations."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",206,35,204,75,1243,1355,
+E17,Le voiture est rouge.,La voiture,pass,La voiture est rouge ! Est-ce que c'est ta propre voiture ou celle d'un ami ?,"[{""original"":""Le voiture"",""corrected"":""La voiture"",""explanation"":""Voiture is a feminine word, so use 'la' instead of 'le'."",""category"":""gender_agreement""}]",1,"{""corrections"":[{""original"":""Le voiture"",""corrected"":""La voiture"",""explanation"":""Voiture is a feminine word, so use 'la' instead of 'le'."",""category"":""gender_agreement""}]}",199,22,197,41,1104,1235,
+E18,Je lève à sept heures.,me lève,pass,Je me lève à sept heures. Est-ce que tu es plutôt du matin ou tu aimes traîner un peu au lit ?,"[{""original"":""Je lève"",""corrected"":""Je me lève"",""explanation"":""To get yourself up, you must use 'me' before the action word."",""category"":""verb_conjugation""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""Je lève"",
+      ""corrected"": ""Je me lève"",
+      ""explanation"": ""To get yourself up, you must use 'me' before the action word."",
+      ""category"": ""verb_conjugation""
+    }
+  ]
+}",201,29,199,73,1529,1639,
+E19,J'ai besoin de le livre.,du livre,fail,"Ah, tu as besoin du livre ! Est-ce que c'est pour tes cours ou pour le plaisir de lire ?","[{""original"":""de le"",""corrected"":""du"",""explanation"":""Use 'du' when 'de' and 'le' come together."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""de le"",
+      ""corrected"": ""du"",
+      ""explanation"": ""Use 'du' when 'de' and 'le' come together."",
+      ""category"": ""other""
+    }
+  ]
+}",202,25,200,65,1183,1326,
+E20,C'est plus meilleur.,meilleur,pass,C'est bien meilleur. Est-ce que tu parles d'un plat que tu as goûté récemment ?,"[{""original"":""plus meilleur"",""corrected"":""meilleur"",""explanation"":""Do not use 'plus' with 'meilleur' because it already means 'better'."",""category"":""vocabulary""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""plus meilleur"",
+      ""corrected"": ""meilleur"",
+      ""explanation"": ""Do not use 'plus' with 'meilleur' because it already means 'better'."",
+      ""category"": ""vocabulary""
+    }
+  ]
+}",200,24,198,72,1012,1109,
+C01,Je travaille à Paris depuis septembre.,none,pass,"C'est génial, tu travailles dans quel quartier exactement ? Est-ce que tu t'es déjà habitué au rythme de la vie parisienne ?",[],0,"{
+  ""corrections"": []
+}",201,33,199,10,1154,1209,
+C02,Nous sommes allés au restaurant samedi soir.,none,pass,"C'est super, vous avez bien mangé ? Quel type de cuisine est-ce que vous avez choisi ?",[],0,"{""corrections"":[]}",203,23,201,5,1216,1366,
+C03,Elle s'est levée tôt ce matin.,none,pass,"C'est une lève-tôt, ou elle avait quelque chose de spécial à faire ? Moi, j'ai eu beaucoup de mal à sortir du lit aujourd'hui.",[],0,"{""corrections"":[]}",204,37,202,5,1196,1433,
+C04,Il faut que tu viennes demain.,none,pass,"D'accord, je peux passer dans la matinée. Est-ce que tu veux qu'on aille prendre un café en ville ?",[],0,"{""corrections"":[]}",202,29,200,5,631,706,
+C05,Je n'ai pas de voiture.,none,pass,C'est assez pratique si tu habites dans une grande ville. Est-ce que tu te déplaces plutôt à vélo ou en transports en commun ?,[],0,"{""corrections"": []}",202,31,200,6,1156,1210,
+C06,"Si j'avais plus de temps, j'apprendrais l'espagnol.",none,pass,"C'est une très bonne idée, l'espagnol est une langue magnifique. Est-ce que tu aimerais voyager dans un pays hispanophone un jour ?",[],0,"{
+  ""corrections"": []
+}",213,35,211,10,1039,1093,
+C07,Je lui ai envoyé un message hier.,none,pass,"C'est super, est-ce qu'il t'a déjà répondu ? J'espère que vous allez pouvoir vous voir bientôt.",[],0,"{""corrections"": []}",202,29,200,6,1043,1188,
+C08,Les réunions commencent à neuf heures.,none,pass,C'est assez tôt pour commencer la journée. Est-ce que tu as beaucoup de réunions prévues pour aujourd'hui ?,[],0,"{""corrections"": []}",202,27,200,6,1192,1306,
+C09,J'ai acheté une nouvelle robe pour le mariage.,none,pass,"C'est génial, elle est de quelle couleur ? Est-ce que tu as déjà trouvé les chaussures pour aller avec ?",[],0,"{""corrections"": []}",205,26,203,6,612,752,
+C10,On va au cinéma ce week-end ?,none,pass,"C'est une excellente idée, j'en ai bien envie. Quel genre de film est-ce que tu aimerais voir ?",[],0,"{
+  ""corrections"": []
+}",203,27,201,12,1012,1109,

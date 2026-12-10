@@ -1,0 +1,33 @@
+﻿id,input,expected_fix,auto_check (verify by hand),reply,corrections_json,corrections_count,corrections_raw,reply_input_tokens,reply_output_tokens,corrections_input_tokens,corrections_output_tokens,latency_ms,roundtrip_ms,error
+P01,j'ai trop la flemme de sortir ce soir,none,pass,"C'est compréhensible, parfois on a juste besoin de rester tranquille chez soi. Tu as prévu de regarder un film ou de lire un peu à la place ?",[],0,"{""corrections"": []}",205,33,203,6,992,1134,
+P02,il est où ton frère,none,pass,"Il est en train de réviser pour ses examens dans sa chambre. Et toi, tu as des frères ou des sœurs ?",[],0,"{
+  ""corrections"": []
+}",199,27,197,12,1534,1643,
+P03,t'inquiète je m'en occupe,none,pass,"C'est super, je savais que je pouvais compter sur toi. Tu penses que ça va te prendre beaucoup de temps ?",[],0,"{
+  ""corrections"": []
+}",203,28,201,10,1278,1436,
+P04,on s'appelle demain si t'es dispo,none,pass,"Ça marche, je suis libre toute la matinée. Quelle heure te conviendrait le mieux ?",[],0,"{""corrections"": []}",205,20,203,6,1008,1123,
+P05,c'est pas grave on fera ça une autre fois,none,pass,"Pas de souci, on se rattrapera bientôt. Est-ce que tu as déjà une idée de ce que tu aimerais faire la prochaine fois ?",[],0,"{""corrections"":[]}",205,31,203,5,1016,1083,
+P06,j'ai pas des frères,pas de frères,pass,"Tu n'as pas de frères ? C'est sympa aussi d'être enfant unique, ou alors tu as peut-être des sœurs ?","[{""original"":""pas des frères"",""corrected"":""pas de frères"",""explanation"":""Use 'de' instead of 'des' after a negative like 'pas'."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""pas des frères"",
+      ""corrected"": ""pas de frères"",
+      ""explanation"": ""Use 'de' instead of 'des' after a negative like 'pas'."",
+      ""category"": ""other""
+    }
+  ]
+}",200,29,198,70,1163,1269,
+P07,tu peux m'aider je comprends pas le exercice,l'exercice,pass,"Bien sûr, je peux t'aider avec l'exercice. De quoi s'agit-il exactement ?","[{""original"":""le exercice"",""corrected"":""l'exercice"",""explanation"":""Use l' before words starting with a vowel."",""category"":""other""}]",1,"{
+  ""corrections"": [
+    {
+      ""original"": ""le exercice"",
+      ""corrected"": ""l'exercice"",
+      ""explanation"": ""Use l' before words starting with a vowel."",
+      ""category"": ""other""
+    }
+  ]
+}",204,22,202,62,1587,1840,
+P08,hier on est resté à la maison parce que il pleuvait,qu'il,fail,"C'est dommage, mais c'est vrai qu'il faisait un temps affreux hier. Est-ce que tu en as profité pour regarder un bon film ou lire un peu ?",[],0,"{
+  ""corrections"": []
+}",208,40,206,10,858,1030,
