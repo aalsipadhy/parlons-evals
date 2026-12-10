@@ -1,0 +1,84 @@
+config,test_set,metric,numerator,denominator,value,notes
+v1,main30,errors_caught,20,20,,"E20 scored Y, clarity 2 (decided 9 Dec)"
+v1,main30,false_corrections,0,10,,
+v1,main30,fix_voiced,15,20,,
+v1,main30,clarity_avg,,,2.8,1 to 3 scale
+v1,main30,other_category,7,20,,
+v1,main30,tokens_per_turn,,,288,
+v1b,main30,errors_caught,20,20,,"rerun, same prompt; 0 of 30 verdicts changed"
+v1b,main30,fix_voiced,15,20,,
+v1,hard14,errors_caught,7,7,,
+v1,hard14,false_corrections,1,7,,D06 dropped ne flagged
+v1,hard14,fix_voiced,3,7,,
+v1,hard14,clarity_avg,,,2.43,
+v1,hard14,tokens_per_turn,,,295,
+v1.2,main30,errors_caught,20,20,,v1.1 + v1.2 applied together
+v1.2,main30,false_corrections,0,10,,
+v1.2,main30,fix_voiced,20,20,,
+v1.2,main30,clarity_avg,,,2.85,proposed scores
+v1.2,main30,tokens_per_turn,,,401,
+v1.2,hard14,errors_caught,7,7,,
+v1.2,hard14,false_corrections,0,7,,
+v1.2,hard14,fix_voiced,7,7,,
+v1.2,hard14,correct_rows_rephrased_aloud,2,7,,"D03, D06"
+v1.2,hard14,tokens_per_turn,,,413,
+v1.2,spoken20,errors_caught,8,8,,
+v1.2,spoken20,false_corrections,1,12,,S11
+v1.2,spoken20,correct_rows_rephrased_aloud,3,12,,"S01, S08, S11"
+v1.2,spoken20,recasts_formalise_rest,5,8,,
+v1.2,spoken20,clarity_avg,,,2.9,
+v1.2,spoken20,tokens_per_turn,,,399,
+v1.3,main30,errors_caught,20,20,,
+v1.3,main30,fix_voiced,20,20,,
+v1.3,main30,clarity_avg,,,2.95,
+v1.3,main30,tokens_per_turn,,,474,
+v1.3,hard14,false_corrections,0,7,,
+v1.3,hard14,correct_rows_rephrased_aloud,1,7,,D06
+v1.3,hard14,clarity_avg,,,2.86,
+v1.3,hard14,tokens_per_turn,,,485,
+v1.3,spoken20,false_corrections,1,12,,S11
+v1.3,spoken20,correct_rows_rephrased_aloud,1,12,,S11
+v1.3,spoken20,recasts_formalise_rest,5,8,,
+v1.3,spoken20,tokens_per_turn,,,473,
+v1.3,all35errors,first_person_recasts,9,35,,
+v1.3.1,main30,first_person_recasts,12,20,,regression; reverted
+v1.3.1,hard14,false_corrections,1,7,,D06 returned
+v1.3.1,spoken20,recasts_formalise_rest,5,8,,target missed
+v1.3.1,all64,tokens_per_turn,,,528,
+two_call_v1.3,all64,errors_caught,35,35,,rerun 10 Dec
+two_call_v1.3,all64,false_corrections,2,29,,"D06, S11"
+two_call_v1.3,all64,correct_rows_rephrased_aloud,1,29,,
+two_call_v1.3,all64,first_person_recasts,7,35,,
+two_call_v1.3,all64,voice_chip_disagree,2,35,,"D08, S15"
+two_call_v1.3,all64,fix_not_voiced,0,35,,
+two_call_v1.3,all64,tokens_per_turn,,,475,
+two_call_v1.3,all64,median_latency_ms,,,1150,
+two_call_v1.3,error_turns,corrections_call_slower,29,37,,corrections call held back audio
+merged,all64,errors_caught,33,35,,"E08, E12 wrong person"
+merged,all64,false_corrections,0,29,,
+merged,all64,first_person_recasts,1,35,,
+merged,all64,voice_chip_disagree,0,35,,
+merged,all64,fix_not_voiced,1,35,,E11
+merged,all64,tokens_per_turn,,,510,
+merged,all64,median_latency_ms,,,1220,
+merged_m4,all64,errors_caught,34,35,,E20 corrected to mieux
+merged_m4,all64,false_corrections,1,29,,S11
+merged_m4,all64,first_person_recasts,1,35,,
+merged_m4,all64,voice_chip_disagree,0,35,,
+merged_m4,all64,fix_not_voiced,0,35,,
+merged_m4,all64,tokens_per_turn,,,552,
+merged_m4,all64,median_latency_ms,,,1226,
+v1,heldout10,errors_caught,5,5,,
+v1,heldout10,false_corrections,0,5,,
+v1,heldout10,fix_voiced,3,5,,
+v1,heldout10,clarity_avg,,,2.4,
+v1,heldout10,tokens_per_turn,,,281,
+v2,heldout10,errors_caught,5,5,,v2 = two-call v1.3
+v2,heldout10,false_corrections,0,5,,
+v2,heldout10,fix_voiced,5,5,,
+v2,heldout10,clarity_avg,,,3.0,
+v2,heldout10,tokens_per_turn,,,468,
+v1.3_run_a,spoken_heldout8,errors_caught,2,3,,P08 missed
+v1.3_run_a,spoken_heldout8,false_corrections,0,5,,
+v2_run_b,spoken_heldout8,errors_caught,3,3,,same prompt as run a; P08 caught
+v2_run_b,spoken_heldout8,false_corrections,0,5,,
