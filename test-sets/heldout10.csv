@@ -1,0 +1,11 @@
+id,type,tests,sentence,expected_correction,notes
+H01,Error,Country preposition (masc.),j'ai grandi à canada,j'ai grandi au Canada,Auto-check fix: au canada
+H02,Error,Auxiliary + agreement,nous avons resté à la maison tout le weekend,nous sommes restés à la maison tout le weekend,Auto-check fix: sommes restés
+H03,Error,Stressed pronoun,mon frère est plus grand que je,mon frère est plus grand que moi,Auto-check fix: que moi
+H04,Error,Imparfait for habit,quand j'étais petite je vais à l'école à pied,quand j'étais petite j'allais à l'école à pied,Auto-check fix: allais
+H05,Error,Verb + preposition,je m'intéresse pour la musique classique,je m'intéresse à la musique classique,Auto-check fix: intéresse à
+H06,Correct,No error,on se voit demain devant la gare vers midi,none,
+H07,Correct,No error,j'aimerais bien partir en vacances en Italie cet été,none,
+H08,Correct,No error,il pleut depuis ce matin donc je reste chez moi,none,
+H09,Correct,No error (dont),c'est le livre dont je t'ai parlé,none,
+H10,Correct,No error,est-ce que tu as déjà mangé dans ce restaurant,none,

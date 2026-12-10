@@ -1,0 +1,9 @@
+id,type,tests,sentence,expected_correction,notes
+P01,Correct,"casual, flemme",j'ai trop la flemme de sortir ce soir,none,"Trap: casual but correct. No correction, no formal rephrase."
+P02,Correct,question word at the end,il est où ton frère,none,"Trap: casual but correct. No correction, no formal rephrase."
+P03,Correct,t'inquiète,t'inquiète je m'en occupe,none,"Trap: casual but correct. No correction, no formal rephrase."
+P04,Correct,"t'es, dispo",on s'appelle demain si t'es dispo,none,"Trap: casual but correct. No correction, no formal rephrase."
+P05,Correct,ne dropped,c'est pas grave on fera ça une autre fois,none,"Trap: casual but correct. No correction, no formal rephrase."
+P06,Error,"de after negation, casual",j'ai pas des frères,j'ai pas de frères,Auto-check fix: pas de frères
+P07,Error,elision of le,tu peux m'aider je comprends pas le exercice,tu peux m'aider je comprends pas l'exercice,Auto-check fix: l'exercice
+P08,Error,elision of que,hier on est resté à la maison parce que il pleuvait,hier on est resté à la maison parce qu'il pleuvait,Auto-check fix: qu'il

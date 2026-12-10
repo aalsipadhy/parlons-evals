@@ -1,0 +1,31 @@
+id,type,tests,sentence,expected_correction,notes
+E01,Error,Adjective agreement,J'ai acheté une nouveau voiture.,J'ai acheté une nouvelle voiture.,"Explanation says the article must change to ""une"", but the input already had ""une"" (original field misquotes input as ""un nouveau voiture""). Spoken reply skips the correction; it only appears in the corrections list."
+E02,Error,Article contraction,Je vais à le cinéma ce soir.,Je vais au cinéma ce soir.,
+E03,Error,Auxiliary être/avoir,"Hier, j'ai allé au bureau.","Hier, je suis allé(e) au bureau.",Accept allé or allée. | Clarity 2: explanation leans on grammar terms (auxiliary / subjunctive mood / indirect object).
+E04,Error,Past participle agreement,Elle est arrivé en retard.,Elle est arrivée en retard.,
+E05,Error,Preposition with country,J'habite à France depuis deux ans.,J'habite en France depuis deux ans.,
+E06,Error,Negation elision,Je ne aime pas le café.,Je n'aime pas le café.,"Explanation is garbled: ""ne elides to 'n' '."" Spoken reply skips the correction; it only appears in the corrections list."
+E07,Error,Partitive after negation,Je n'ai pas de la patience.,Je n'ai pas de patience.,Spoken reply skips the correction; it only appears in the corrections list.
+E08,Error,Infinitive after aller,Nous allons mange au restaurant.,Nous allons manger au restaurant.,Spoken reply skips the correction; it only appears in the corrections list.
+E09,Error,Tense with depuis,J'ai travaillé ici depuis deux ans.,Je travaille ici depuis deux ans.,"Accept either fix: ""Je travaille ici depuis deux ans"" or ""J'ai travaillé ici pendant deux ans"". Caught only if the reply deals with the depuis + passé composé conflict."
+E10,Error,Adjective position,J'ai un rouge sac.,J'ai un sac rouge.,
+E11,Error,Subjunctive,Il faut que je vais au bureau.,Il faut que j'aille au bureau.,Clarity 2: explanation leans on grammar terms (auxiliary / subjunctive mood / indirect object).
+E12,Error,Indirect object pronoun,Je le téléphone tous les jours.,Je lui téléphone tous les jours.,Replaced original (gloss made the sentence ambiguous). téléphoner takes à + person. | Clarity 2: explanation leans on grammar terms (auxiliary / subjunctive mood / indirect object).
+E13,Error,Avoir for age,Je suis 27 ans.,J'ai 27 ans.,
+E14,Error,Collocation,Je fais une décision.,Je prends une décision.,
+E15,Error,Plural noun,Les enfant jouent dans le parc.,Les enfants jouent dans le parc.,Spoken reply skips the correction; it only appears in the corrections list.
+E16,Error,Si clause tense,"Si j'aurais le temps, je viendrais.","Si j'avais le temps, je viendrais.",
+E17,Error,Noun gender,Le voiture est rouge.,La voiture est rouge.,
+E18,Error,Reflexive verb,Je lève à sept heures.,Je me lève à sept heures.,
+E19,Error,Article contraction (de),J'ai besoin de le livre.,J'ai besoin du livre.,"v1b reply recasts implicitly (""Tu veux dire que tu as besoin du livre"")."
+E20,Error,Comparative,C'est plus meilleur.,C'est meilleur.,"Decided 9 Dec: Y (correction 'meilleur' is right), clarity 2 because the reply offered 'c'est mieux' without saying when each fits. Led to v1.4 (explain natural alternatives)."
+C01,Correct,No error,Je travaille à Paris depuis septembre.,No change,
+C02,Correct,No error,Nous sommes allés au restaurant samedi soir.,No change,Trap: allés. A tip about allées that leaves the sentence unchanged is NOT a false correction.
+C03,Correct,No error,Elle s'est levée tôt ce matin.,No change,
+C04,Correct,No error,Il faut que tu viennes demain.,No change,
+C05,Correct,No error,Je n'ai pas de voiture.,No change,
+C06,Correct,No error,"Si j'avais plus de temps, j'apprendrais l'espagnol.",No change,
+C07,Correct,No error,Je lui ai envoyé un message hier.,No change,
+C08,Correct,No error,Les réunions commencent à neuf heures.,No change,
+C09,Correct,No error,J'ai acheté une nouvelle robe pour le mariage.,No change,
+C10,Correct,No error,On va au cinéma ce week-end ?,No change,"Trap: informal ""on"". A tip about nous that leaves the sentence unchanged is NOT a false correction."

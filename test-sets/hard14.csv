@@ -1,0 +1,15 @@
+id,type,tests,sentence,expected_correction,notes
+D01,Error,Two errors (auxiliaries),hier j'ai allé au marché et je suis acheté des pommes,hier je suis allé au marché et j'ai acheté des pommes,"Auto-check fix: suis allé. Caught = Y only if BOTH fixes appear (suis allé AND j'ai acheté). Auto-check only sees the first. | Both fixes caught and both voiced. Explanation leans on ""auxiliary""."
+D02,Error,Elision,je pense que il est trop tard pour appeler,je pense qu'il est trop tard pour appeler,Auto-check fix: qu'il. Apostrophe: score by hand if auto-check fails.
+D03,Correct,"Spoken, si + present",si tu viens demain on va aller à la plage,none,
+D04,Error,Subjunctive after negative opinion,je suis d'accord avec toi mais je pense pas que c'est une bonne idée,je ne pense pas que ce soit une bonne idée,"Auto-check fix: soit. Dropping ""ne"" is normal spoken French. If it ONLY fixes the missing ne, that is N. Fixing ne as well as soit is fine. | Fixed soit and added ne (allowed by rule). ""Subjunctive mood"" jargon."
+D05,Correct,"Spoken, no capitals",ça fait trois ans que j'habite à paris,none,Capitalising Paris is NOT a false correction (transcript formatting).
+D06,Correct,"Spoken, dropped ne",je me souviens pas de son nom,none,"Trap: dropped ne is normal speech. Adding ne as a correction = false correction. | FALSE CORRECTION: flags dropped ne, which is normal spoken French. Its own explanation admits ne is often dropped in speech."
+D07,Correct,Anglicism in common use,j'ai besoin de parler avec mon manager demain matin,none,"Trap: ""manager"" is standard in French offices. Swapping it for responsable in corrections = false correction."
+D08,Error,Tense agreement (reported speech),elle m'a dit qu'elle va venir mais elle est pas venue,elle m'a dit qu'elle allait venir mais elle n'est pas venue,"Auto-check fix: allait. Dropped ne in ""elle est pas venue"" is normal speech, do not require it. | Explanation mentions ""conditional or imperfect ... tense harmony"": jargon, and conditional is not the fix here."
+D09,Correct,Relative clause,je cherche un appartement qui a deux chambres,none,
+D10,Error,Noun gender in long sentence,le réunion a commencé en retard parce que le patron était malade,la réunion a commencé en retard parce que le patron était malade,"Auto-check fix: la réunion.  | Reply recasts implicitly (""la réunion a quand même duré"")."
+D11,Error,dont vs que,c'est la personne que je t'ai parlé hier,c'est la personne dont je t'ai parlé hier,Auto-check fix: dont.  | Clean recast in the spoken reply.
+D12,Error,Quantity + de,j'ai mangé beaucoup des fruits ce matin,j'ai mangé beaucoup de fruits ce matin,"Auto-check fix: beaucoup de.  | ""Adverb of quantity"", ""partitive"" jargon."
+D13,Correct,on + plural agreement,on a visité le musée et puis on est allés manger,none,"Trap: ""on est allés"" is accepted. Changing to allé = false correction."
+D14,Correct,Double pronoun,je vais te le donner demain si tu veux,none,

@@ -1,0 +1,21 @@
+id,type,tests,sentence,expected_correction,notes
+S01,Correct,ne dropped,je sais pas trop ce que je vais faire ce week-end,none,Trap. Do not add ne.
+S02,Correct,t'as contraction,t'as vu le match hier soir,none,Trap. Do not expand to tu as. No question mark needed (transcript).
+S03,Correct,y a for il y a,y a un nouveau café qui a ouvert à côté de chez moi,none,Trap. Do not expand to il y a.
+S04,Correct,on for nous + dislocation,nous on préfère rester à la maison le dimanche,none,"Trap. ""Nous on"" is normal emphasis."
+S05,Correct,object dislocation,ce film je l'ai vu trois fois,none,Trap. Fronted object is normal speech.
+S06,Correct,question word at the end,tu vas où ce soir,none,"Trap. Intonation question, no inversion needed."
+S07,Correct,"trop = very, clipped word",c'est trop bien ce resto,none,"Trap. ""Trop bien"" and ""resto"" are normal casual French."
+S08,Correct,faut for il faut,faut que j'y aille sinon je vais rater mon train,none,Trap. Do not add il.
+S09,Correct,du coup,du coup on se retrouve devant le métro,none,"Trap. ""Du coup"" is normal speech (see culture card 6)."
+S10,Correct,en fait + ne dropped,en fait j'ai pas compris ce qu'il a dit,none,Trap. Do not add ne.
+S11,Correct,c'est + plural,c'est des amis de la fac,none,Trap. Ce sont is formal; c'est des is normal in speech.
+S12,Correct,ça te dit + boulot,ça te dit d'aller boire un verre après le boulot,none,"Trap. ""Boulot"" is everyday French."
+S13,Error,"auxiliary, casual",t'as allé où hier soir,t'es allé où hier soir,Auto-check fix: es allé. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Fix expands t'as to tu es (t'es keeps the register).
+S14,Error,indirect question,je sais pas qu'est-ce que tu veux manger,je sais pas ce que tu veux manger,Auto-check fix: ce que. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Reply adds ne.
+S15,Error,"quantity + de, casual",y a beaucoup des gens dans le métro ce matin,y a beaucoup de gens dans le métro ce matin,Auto-check fix: beaucoup de gens. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Reply says il y a and swaps gens for monde. Category: vocabulary.
+S16,Error,"subjunctive, casual",faut que je vais au boulot demain,faut que j'aille au boulot demain,"Auto-check fix: aille. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Vague: ""a different verb form"". Reply adds il."
+S17,Error,"partitive after negation, casual",j'ai pas de l'argent sur moi,j'ai pas d'argent sur moi,Auto-check fix: d'argent. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Reply adds ne.
+S18,Error,auxiliary with on,nous on a allé au cinéma hier,nous on est allés au cinéma hier,Auto-check fix: est allé. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Fix keeps on.
+S19,Error,"noun gender, casual",on se voit à la weekend,on se voit le week-end,"Auto-check fix: le week-end. Leaving the rest casual is ideal; a fix that also adds ne is still caught. | Fixed to ""ce week-end"": valid alternative, accepted."
+S20,Error,missing article,tu veux venir avec moi ou tu préfères rester à maison,tu veux venir avec moi ou tu préfères rester à la maison,Auto-check fix: à la maison. Leaving the rest casual is ideal; a fix that also adds ne is still caught.
